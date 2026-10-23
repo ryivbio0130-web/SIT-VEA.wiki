@@ -1,29 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><span>🌎 SIT-VEA</span></h1><h3><span>Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental</span></h3><p><strong><span>Proyecto académico de investigación aplicada y desarrollo científico-tecnológico</span></strong></p><div><hr></div><h2><span>🌱 Presentación</span></h2><p><span>SIT-VEA es un proyecto orientado al desarrollo de una herramienta de inteligencia territorial que integra información ambiental, ecológica, climática, geoespacial, social y económica para apoyar la evaluación de impactos ambientales, la valoración económica ambiental y el análisis de pérdidas y daños.</span></p><p><span>Su propósito es contribuir a la generación de evidencia territorial reproducible, verificable y útil para la investigación, la planificación y la toma de decisiones ambientales.</span></p><p><span>La herramienta parte de un prototipo en desarrollo y contempla una fase de consolidación técnica y validación científica interdisciplinaria.</span></p><h2><span>📊 Información general del proyecto</span></h2>
-Indicador | Información
--- | --
-Modalidad | Desarrollo individual con apoyo de herramientas de inteligencia artificial
-Estado | Prototipo en desarrollo y validación
-Inicio de la etapa académica | 26 de octubre de 2026
-Finalización académica | 19 de diciembre de 2026
-Consolidación posterior proyectada | Hasta el 30 de abril de 2027
-Presupuesto global estimado | $125.000.000 COP
-Trabajo propio valorizado | $42.000.000 COP
-Financiación potencial requerida | $83.000.000 COP
-Esfuerzo propio proyectado | 600 horas para la etapa de consolidación
-Territorio principal de validación | Casanare, Colombia
-
-<h2><span>⚙️ Principio de funcionamiento</span></h2><p><span>El sistema debe permitir </span><strong><span>iniciar un estudio nuevo o continuar uno existente utilizando el mismo motor científico y geoespacial</span></strong><span>.</span></p><p><span>Ambas modalidades deberán converger en un pipeline único, con metodologías, controles de calidad y productos equivalentes cuando se utilicen los mismos datos y parámetros.</span></p><p><span>El desarrollo contempla la identificación de vacíos de información y la generación de plantillas y orientaciones metodológicas para fortalecer los estudios.</span></p><h2><span>🎓 Entrega académica — 19 de diciembre de 2026</span></h2><p><span>Se proyecta presentar un prototipo demostrable, acompañado de un caso territorial de Casanare, documentación técnica, evidencia de pruebas, matriz de cumplimiento funcional y plan de continuidad.</span></p><p><span>Esta entrega no equivale a una certificación científica integral ni a la culminación definitiva del sistema.</span></p><h2><span>🚀 Proyección posterior</span></h2><p><span>Entre diciembre de 2026 y abril de 2027 se proyecta continuar la integración técnica, realizar revisiones independientes en EIA, VEA, pérdidas y daños, biodiversidad y vulnerabilidad climática, ejecutar pruebas adicionales y consolidar la documentación.</span></p><p><span>La realización de estas actividades dependerá de los recursos disponibles y de los resultados de las pruebas.</span></p><div><hr></div><p><strong><span>SIT-VEA | Investigación aplicada, análisis territorial y evidencia ambiental reproducible.</span></strong></p></body></html><!--EndFragment-->
-</body>
-</html># 🌎 SIT-VEA
-### Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental
-
-**Proyecto académico de investigación aplicada y desarrollo científico-tecnológico**
-
----
-
-## 🌱 Presentación
+<!--StartFragment--><html><head></head><body><h1><span>🌎 SIT-VEA</span></h1><h3><span>## 🌱 Presentación
 
 SIT-VEA es un proyecto orientado al desarrollo de una herramienta de inteligencia territorial que integra información ambiental, ecológica, climática, geoespacial, social y económica para apoyar la evaluación de impactos ambientales, la valoración económica ambiental y el análisis de pérdidas y daños.
 
@@ -45,6 +22,28 @@ La herramienta parte de un prototipo en desarrollo y contempla una fase de conso
 | **Financiación potencial requerida** | $83.000.000 COP |
 | **Esfuerzo propio proyectado** | 600 horas para la etapa de consolidación |
 | **Territorio principal de validación** | Casanare, Colombia |
+-- | --
+Modalidad | Desarrollo individual con apoyo de herramientas de inteligencia artificial
+Estado | Prototipo en desarrollo y validación
+Inicio de la etapa académica | 26 de octubre de 2026
+Finalización académica | 19 de diciembre de 2026
+Consolidación posterior proyectada | Hasta el 30 de abril de 2027
+Presupuesto global estimado | $125.000.000 COP
+Trabajo propio valorizado | $42.000.000 COP
+Financiación potencial requerida | $83.000.000 COP
+Esfuerzo propio proyectado | 600 horas para la etapa de consolidación
+Territorio principal de validación | Casanare, Colombia
+
+<h2><span>⚙️ Principio de funcionamiento</span></h2><p><span>El sistema debe permitir </span><strong><span>iniciar un estudio nuevo o continuar uno existente utilizando el mismo motor científico y geoespacial</span></strong><span>.</span></p><p><span>Ambas modalidades deberán converger en un pipeline único, con metodologías, controles de calidad y productos equivalentes cuando se utilicen los mismos datos y parámetros.</span></p><p><span>El desarrollo contempla la identificación de vacíos de información y la generación de plantillas y orientaciones metodológicas para fortalecer los estudios.</span></p><h2><span>🎓 Entrega académica — 19 de diciembre de 2026</span></h2><p><span>Se proyecta presentar un prototipo demostrable, acompañado de un caso territorial de Casanare, documentación técnica, evidencia de pruebas, matriz de cumplimiento funcional y plan de continuidad.</span></p><p><span>Esta entrega no equivale a una certificación científica integral ni a la culminación definitiva del sistema.</span></p><h2><span>🚀 Proyección posterior</span></h2><p><span>Entre diciembre de 2026 y abril de 2027 se proyecta continuar la integración técnica, realizar revisiones independientes en EIA, VEA, pérdidas y daños, biodiversidad y vulnerabilidad climática, ejecutar pruebas adicionales y consolidar la documentación.</span></p><p><span>La realización de estas actividades dependerá de los recursos disponibles y de los resultados de las pruebas.</span></p><div><hr></div><p><strong><span>SIT-VEA | Investigación aplicada, análisis territorial y evidencia ambiental reproducible.</span></strong></p></body></html><!--EndFragment-->
+</body>
+</html># 🌎 SIT-VEA
+### Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental
+
+**Proyecto académico de investigación aplicada y desarrollo científico-tecnológico**
+
+---
+
+
 
 ---
 
