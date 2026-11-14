@@ -1,1 +1,12 @@
-[Ejecucion-Semana-2-corregida.md](https://github.com/user-attachments/files/34834478/Ejecucion-Semana-2-corregida.md)
+<html>
+<body>
+<!--StartFragment--><h1><span>Ejecución Proyecto — Semana 2</span></h1><p><strong><span>Proyecto:</span></strong><span> SIT-VEA — Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental</span><br><strong><span>Periodo:</span></strong><span> 2 al 8 de noviembre de 2026</span><br><strong><span>Fase:</span></strong><span> Ejecución académica</span><br><strong><span>Actividades programadas:</span></strong><span> A04, A05 y A06</span><br><strong><span>Paquetes EDT:</span></strong><span> 3.1, 3.2 y 3.3</span><br><strong><span>Hito:</span></strong><span> H02 — Flujos de estudio revisados</span><br><strong><span>Versión alcanzada:</span></strong><span> SIT-VEA 1.4.0</span></p><h2><span>1. Cumplimiento del cronograma</span></h2><p><span>Durante la segunda semana se avanzó en la integración funcional y arquitectónica del motor SIT-VEA, tomando como referencia los requerimientos establecidos durante el diagnóstico de la Semana 1.</span></p><p><span>El trabajo se concentró en corregir la separación existente entre los procedimientos para iniciar un estudio nuevo y continuar uno previamente desarrollado. Esta condición representaba una limitación de la arquitectura, debido a que ambos procedimientos podían seguir rutas diferentes de procesamiento.</span></p><p><span>Como resultado, se implementó un núcleo común de ejecución mediante la función </span><code><span>motor.ejecutar</span></code><span>, permitiendo que la creación y recuperación de estudios compartieran los mismos procedimientos científicos y geoespaciales. Las diferencias entre ambas modalidades quedaron asociadas principalmente a la creación, recuperación y actualización del estado del proyecto.</span></p><p><span>Paralelamente, se incorporaron mecanismos de conservación de fuentes, gestión de respaldos, actualización selectiva de resultados, selección modular de procedimientos y fortalecimiento de la ingesta automática.</span></p><h3><span>Actividades programadas y ejecutadas</span></h3>
+Código | Actividad | Ejecución realizada | Estado
+-- | -- | -- | --
+A04 | Verificación de estudios nuevos | Implementación y pruebas del inicio de estudios mediante el motor común, con selección de procedimientos y diagnóstico de entradas. | Completada
+A05 | Verificación de estudios existentes | Pruebas de recuperación, restauración de respaldos, conservación de fuentes y continuación de estudios. | Completada
+A06 | Verificación del motor común | Unificación del procesamiento y pruebas de equivalencia entre estudios nuevos, continuados y restaurados. | Completada
+
+<!--EndFragment-->
+</body>
+</html>
