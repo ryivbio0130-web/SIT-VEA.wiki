@@ -17,15 +17,28 @@ El seguimiento distingue los avances comprobados, los componentes en desarrollo 
 
 | Semana | Periodo | Estado |
 |---|---|---|
-| [Semana 1](Ejecucion-Semana-1) | 26 de octubre – 1 de noviembre | Reconstrucción retrospectiva |
-| [Semana 2](Ejecucion-Semana-2) | 2 – 8 de noviembre | Reconstrucción con evidencia técnica |
-| [Semana 3](Ejecucion-Semana-3) | 9 – 15 de noviembre | En ejecución |
-| [Semana 4](Ejecucion-Semana-4) | 16 – 22 de noviembre | Programada |
-| [Semana 5](Ejecucion-Semana-5) | 23 – 29 de noviembre | Programada |
-| [Semana 6](Ejecucion-Semana-6) | 30 de noviembre – 6 de diciembre | Programada |
-| [Semana 7](Ejecucion-Semana-7) | 7 – 13 de diciembre | Programada |
+| [Semana 1](Ejecucion-Semana-1) | 26 de octubre – 1 de noviembre | Completada — diagnóstico documentado |
+| [Semana 2](Ejecucion-Semana-2) | 2–8 de noviembre | Completada — integración del motor verificada |
+| [Semana 3](Ejecucion-Semana-3) | 9–15 de noviembre | En ejecución — revisión metodológica |
+| Semana 4 | 16–22 de noviembre | Programada |
+| Semana 5 | 23–29 de noviembre | Programada |
+| Semana 6 | 30 de noviembre – 6 de diciembre | Programada |
+| Semana 7 | 7–13 de diciembre | Programada |
+| Semana 8 | 14–19 de diciembre | Programada |
 
-La Semana 8 (14–19 de diciembre) estará dedicada al cierre académico y a la sección independiente **Resultados Ejecución**.
+La Semana 8 estará dedicada al cierre académico y a la sesión independiente de Resultados de Ejecución.
+
+## Estado actual del proyecto
+
+**Corte de seguimiento: 13 de noviembre de 2026.**
+
+Durante las primeras tres semanas se han desarrollado las siguientes actividades:
+
+- **Semana 1:** diagnóstico del prototipo, identificación de limitaciones funcionales y formulación de requerimientos para el fortalecimiento del motor.
+- **Semana 2:** integración de los procedimientos para estudios nuevos y existentes mediante un núcleo común, con evolución hasta la versión 1.4.0 y 89 pruebas automatizadas aprobadas.
+- **Semana 3:** revisión metodológica de VEA, vulnerabilidad climática y pérdidas y daños, con énfasis en los requerimientos de información y las posibilidades de automatización.
+
+Las pruebas técnicas de ingesta, procesamiento geoespacial y revisión de productos previstas para la Semana 3 permanecen pendientes de ejecución.
 
 ## Componentes de seguimiento
 
@@ -38,14 +51,15 @@ La Semana 8 (14–19 de diciembre) estará dedicada al cierre académico y a la 
 ## Líneas de desarrollo
 
 - Consolidación del motor integrado de evaluación territorial.
-- Ingesta, procesamiento, validación y trazabilidad de datos.
+- Fortalecimiento de la adquisición automática y validación de datos.
 - Ejecución modular de metodologías ambientales y territoriales.
 - Generación de productos técnicos y geoespaciales.
-- Estrategia de visualización adaptable al tipo de estudio.
-- Revisión metodológica de información primaria para vulnerabilidad climática y pérdidas y daños.
-- Documentación, pruebas y validación progresiva.
-
-Los procedimientos se seleccionan según los objetivos y requerimientos de cada estudio. SIT-VEA no exige ejecutar todo su portafolio de análisis en cada consultoría.
+- Estrategias de visualización adaptadas al tipo de estudio.
+- Revisión metodológica de VEA, vulnerabilidad climática y pérdidas y daños.
+- Reestructuración de DataFrames y diferenciación entre información secundaria y datos primarios indispensables.
+- Evaluación de la pertinencia de incorporar aprendizaje automático, incluyendo Random Forest, y de construir bases de datos para entrenamiento.
+- Exploración de índices de valoración cualitativa o no monetaria para pérdidas y daños no económicos, sujetos a revisión bibliográfica y validación metodológica.
+- Documentación, pruebas y validación progresiva del sistema.
 
 ## Criterio para medir avances
 
