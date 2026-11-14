@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1><span>Ejecución Proyecto — Semana 2</span></h1><p><strong><span>Proyecto:</span></strong><span> SIT-VEA — Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental</span><br><strong><span>Periodo:</span></strong><span> 2 al 8 de noviembre de 2026</span><br><strong><span>Fase:</span></strong><span> Ejecución académica</span><br><strong><span>Actividades programadas:</span></strong><span> A04, A05 y A06</span><br><strong><span>Paquetes EDT:</span></strong><span> 3.1, 3.2 y 3.3</span><br><strong><span>Hito:</span></strong><span> H02 — Flujos de estudio revisados</span><br><strong><span>Versión alcanzada:</span></strong><span> SIT-VEA 1.4.0</span></p><h2><span>1. 
+<!--StartFragment--><h1><span>Ejecución Proyecto — Semana 2</span></h1><p><strong><span>Proyecto:</span></strong><span> SIT-VEA — Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental</span><br><strong><span>Periodo:</span></strong><span> 2 al 8 de noviembre de 2026</span><br><strong><span>Fase:</span></strong><span> Ejecución académica</span><br><strong><span>Actividades programadas:</span></strong><span> A04, A05 y A06</span><br><strong><span>Paquetes EDT:</span></strong><span> 3.1, 3.2 y 3.3</span><br><strong><span>Hito:</span></strong><span> H02 — Flujos de estudio revisados</span><br><strong><span>Versión alcanzada:</span></strong><span> SIT-VEA 1.4.0</span></p><h2><span>. 
 
 ## 1. Cumplimiento del cronograma
 
