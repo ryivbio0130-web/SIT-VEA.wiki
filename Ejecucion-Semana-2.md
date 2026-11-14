@@ -234,9 +234,9 @@ La evolución hasta la versión 1.4.0 permitió alcanzar 89 pruebas automatizada
 
 **Referencias internas del proyecto**
 
-- [[Ejecución — Semana 1](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-1)](Ejecucion-Semana-1)
-- [[Cronograma del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Cronograma-del-Proyecto)](Cronograma-del-Proyecto)
-- [[Alcance del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Alcance-del-Proyecto)](Alcance-del-Proyecto)
-- [[Matriz de Riesgos](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Matriz-de-Riesgos)](Matriz-de-Riesgos)
-- [[Arquitectura del Sistema](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Arquitectura-del-Sistema)](Arquitectura-del-Sistema)
-- [[Avances del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Avances-del-Proyecto)](Avances-del-Proyecto)
+- [[Ejecución — Semana 1](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-2/Ejecucion-Semana-1)](Ejecucion-Semana-1)
+- [[Cronograma del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-2/Cronograma-del-Proyecto)](Cronograma-del-Proyecto)
+- [[Alcance del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-2/Alcance-del-Proyecto)](Alcance-del-Proyecto)
+- [[Matriz de Riesgos](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-2/Matriz-de-Riesgos)](Matriz-de-Riesgos)
+- [[Arquitectura del Sistema](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-2/Arquitectura-del-Sistema)](Arquitectura-del-Sistema)
+- [[Avances del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-2/Avances-del-Proyecto)](Avances-del-Proyecto)
