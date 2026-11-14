@@ -1,6 +1,17 @@
 <html>
 <body>
-<!--StartFragment--><h1><span>Ejecución Proyecto — Semana 2</span></h1><p><strong><span>Proyecto:</span></strong><span> SIT-VEA — Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental</span><br><strong><span>Periodo:</span></strong><span> 2 al 8 de noviembre de 2026</span><br><strong><span>Fase:</span></strong><span> Ejecución académica</span><br><strong><span>Actividades programadas:</span></strong><span> A04, A05 y A06</span><br><strong><span>Paquetes EDT:</span></strong><span> 3.1, 3.2 y 3.3</span><br><strong><span>Hito:</span></strong><span> H02 — Flujos de estudio revisados</span><br><strong><span>Versión alcanzada:</span></strong><span> SIT-VEA 1.4.0</span></p><h2><span>1. 
+<!--StartFragment--><h1><span>Ejecución Proyecto — Semana 2</span></h1><p><strong><span>Proyecto:</span></strong><span> SIT-VEA — Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental</span><br><strong><span>Periodo:</span></strong><span> 2 al 8 de noviembre de 2026</span><br><strong><span>Fase:</span></strong><span> Ejecución académica</span><br><strong><span>Actividades programadas:</span></strong><span> A04, A05 y A06</span><br><strong><span>Paquetes EDT:</span></strong><span> 3.1, 3.2 y 3.3</span><br><strong><span>Hito:</span></strong><span> H02 — Flujos de estudio revisados</span><br><strong><span>Versión alcanzada:</span></strong><span> SIT-VEA 1.4.0</span></p><h2><span>1. Cumplimiento semanal: 100 % de las actividades A04, A05 y A06.</span></strong></p><p><strong><span>Hito H02:</span></strong><span> cumplido mediante evidencia de pruebas de ambos flujos.</span></p><p><strong><span>Desviación del cronograma:</span></strong><span> sin retrasos identificados en las actividades previstas.</span></p><p><strong><span>Aspectos pendientes:</span></strong><span> validación ampliada de los mecanismos de ingesta, revisión geoespacial de productos, pruebas integrales en Google Colab y fortalecimiento de las estructuras definitivas de información.</span></p><p><strong><span>Continuidad:</span></strong><span> durante la Semana 3, del 9 al 15 de noviembre, se abordarán las actividades A07, A08 y A09, correspondientes a las pruebas de ingesta y calidad de datos, procesamiento geoespacial y revisión de productos y respaldos.</span></p><div><hr></div><p><strong><span>Referencias internas del proyecto</span></strong></p><ul><li><p><a href="Ejecucion-Semana-1"><span>Ejecución — Semana 1</span></a></p></li><li><p><a href="Cronograma-del-Proyecto"><span>Cronograma del Proyecto</span></a></p></li><li><p><a href="Alcance-del-Proyecto"><span>Alcance del Proyecto</span></a></p></li><li><p><a href="Matriz-de-Riesgos"><span>Matriz de Riesgos</span></a></p></li><li><p><a href="Arquitectura-del-Sistema"><span>Arquitectura del Sistema</span></a></p></li><li><p><a href="Avances-del-Proyecto"><span>Avances del Proyecto</span></a></p></li></ul><!--EndFragment-->
+</body>
+</html># Ejecución Proyecto — Semana 2
+
+**Proyecto:** SIT-VEA — Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental  
+**Periodo:** 2 al 8 de noviembre de 2026  
+**Fase:** Ejecución académica  
+**Actividades programadas:** A04, A05 y A06  
+**Paquetes EDT:** 3.1, 3.2 y 3.3  
+**Hito:** H02 — Flujos de estudio revisados  
+**Versión alcanzada:** SIT-VEA 1.4.0
+
 ## 1. Cumplimiento del cronograma
 
 Durante la segunda semana se avanzó en la integración funcional y arquitectónica del motor SIT-VEA, tomando como referencia los requerimientos establecidos durante el diagnóstico de la Semana 1.
