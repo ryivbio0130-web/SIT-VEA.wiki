@@ -1,4 +1,4 @@
-</html># Ejecución Proyecto — Semana 2
+# Ejecución Proyecto — Semana 2
 
 **Proyecto:** SIT-VEA — Sistema de Inteligencia Territorial para la Valoración y Evaluación Ambiental  
 **Periodo:** 2 al 8 de noviembre de 2026  
@@ -223,9 +223,9 @@ La evolución hasta la versión 1.4.0 permitió alcanzar 89 pruebas automatizada
 
 ### Referencias internas del proyecto
 
-- [[Ejecución — Semana 1](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-1)](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-1)
-- [[Cronograma del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Cronograma-del-Proyecto)](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Cronograma-del-Proyecto)
-- [[Alcance del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Alcance-del-Proyecto)](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Alcance-del-Proyecto)
-- [[Matriz de Riesgos](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Matriz-de-Riesgos)](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Matriz-de-Riesgos)
-- [[Arquitectura del Sistema](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Arquitectura-del-Sistema)](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Arquitectura-del-Sistema)
-- [[Avances del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Avances-del-Proyecto)](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Avances-del-Proyecto)
+- [Ejecución — Semana 1](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Ejecucion-Semana-1)
+- [Cronograma del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Cronograma-del-Proyecto)
+- [Alcance del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Alcance-del-Proyecto)
+- [Matriz de Riesgos](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Matriz-de-Riesgos)
+- [Arquitectura del Sistema](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Arquitectura-del-Sistema)
+- [Avances del Proyecto](https://github.com/ryivbio0130-web/SIT-VEA/wiki/Avances-del-Proyecto)
